@@ -1,0 +1,5 @@
+{
+  "name": "English Fun for Grade 8",
+  "description": "An interactive web application for 8th-grade students to learn English through lessons and quizzes based on their textbook units. Features include topic selection, lesson content, multiple-choice quizzes, immediate feedback with explanations, and score tracking.",
+  "requestFramePermissions": []
+}
